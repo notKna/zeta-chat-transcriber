@@ -1,0 +1,23 @@
+# Working directories and generated outputs
+work/
+Zeta_Transcription_*.html
+Zeta_Transcription_*.txt
+
+# Screen recording video files
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Archives & OS files
+*.zip
+.DS_Store
+Thumbs.db
